@@ -1,0 +1,26 @@
+<svg width="100%" viewBox="0 0 680 360" role="img"><title>I.32 exterior angle</title>
+<line x1="160" y1="320" x2="520" y2="320" stroke="var(--color-text-primary)" stroke-width="1.5"/>
+<line x1="260" y1="80" x2="160" y2="320" stroke="var(--color-text-primary)" stroke-width="1.5"/>
+<line x1="260" y1="80" x2="400" y2="320" stroke="var(--color-text-primary)" stroke-width="1.5"/>
+<line x1="400" y1="320" x2="455" y2="188" stroke="#5f7d8a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M248.5 107.7 A 30 30 0 0 0 275.1 105.9" fill="none" stroke="#ff8c1a" stroke-width="2"/>
+<path d="M171.5 292.3 A 30 30 0 0 1 190 320" fill="none" stroke="#37f0a0" stroke-width="2"/>
+<path d="M370 320 A 30 30 0 0 1 384.9 294.1" fill="none" stroke="#5f7d8a" stroke-width="2"/>
+<path d="M384.9 294.1 A 30 30 0 0 1 411.5 292.3" fill="none" stroke="#ff8c1a" stroke-width="2"/>
+<path d="M411.5 292.3 A 30 30 0 0 1 430 320" fill="none" stroke="#37f0a0" stroke-width="2"/>
+<text class="ts" x="262" y="126" fill="#ff8c1a">1</text>
+<text class="ts" x="394" y="278" fill="#ff8c1a">1</text>
+<text class="ts" x="195" y="298" fill="#37f0a0">2</text>
+<text class="ts" x="435" y="298" fill="#37f0a0">2</text>
+<text class="ts" x="357" y="301" fill="#5f7d8a">3</text>
+<circle cx="260" cy="80" r="3" fill="var(--color-text-primary)"/>
+<circle cx="160" cy="320" r="3" fill="var(--color-text-primary)"/>
+<circle cx="400" cy="320" r="3" fill="var(--color-text-primary)"/>
+<circle cx="520" cy="320" r="3" fill="var(--color-text-primary)"/>
+<circle cx="455" cy="188" r="3" fill="var(--color-text-primary)"/>
+<text class="th" x="248" y="70">A</text><text class="th" x="146" y="338">B</text>
+<text class="th" x="396" y="340">C</text><text class="th" x="516" y="338">D</text>
+<text class="th" x="462" y="186">E</text>
+<text class="ts" x="540" y="120" fill="#ff8c1a">1 = ∠BAC = ∠ACE</text>
+<text class="ts" x="540" y="142" fill="#37f0a0">2 = ∠ABC = ∠ECD</text>
+<text class="ts" x="540" y="164" fill="#5f7d8a">3 = ∠ACB</text></svg>

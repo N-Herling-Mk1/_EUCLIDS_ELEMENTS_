@@ -1,0 +1,18 @@
+<svg width="100%" viewBox="0 0 680 350" role="img"><title>I.29 alternate interior angles</title>
+<line x1="120" y1="120" x2="560" y2="120" stroke="var(--color-text-primary)" stroke-width="1.5"/>
+<line x1="120" y1="260" x2="560" y2="260" stroke="var(--color-text-primary)" stroke-width="1.5"/>
+<line x1="230" y1="70" x2="430" y2="320" stroke="#22e0ff" stroke-width="1.5"/>
+<path d="M456 114 L 462 120 L 456 126" fill="none" stroke="var(--color-text-secondary)" stroke-width="1.2"/>
+<path d="M456 254 L 462 260 L 456 266" fill="none" stroke="var(--color-text-secondary)" stroke-width="1.2"/>
+<path d="M240 120 A 30 30 0 0 0 288.7 143.4" fill="none" stroke="#ff8c1a" stroke-width="2"/>
+<path d="M300 120 A 30 30 0 0 1 288.7 143.4" fill="none" stroke="#37f0a0" stroke-width="2"/>
+<path d="M412 260 A 30 30 0 0 0 363.3 236.6" fill="none" stroke="#ff8c1a" stroke-width="2"/>
+<text class="ts" x="252" y="160" fill="#ff8c1a">α</text>
+<text class="ts" x="306" y="150" fill="#37f0a0">β</text>
+<text class="ts" x="392" y="238" fill="#ff8c1a">α</text>
+<circle cx="270" cy="120" r="3" fill="var(--color-text-primary)"/>
+<circle cx="382" cy="260" r="3" fill="var(--color-text-primary)"/>
+<text class="th" x="102" y="124">A</text><text class="th" x="566" y="124">B</text>
+<text class="th" x="102" y="264">C</text><text class="th" x="566" y="264">D</text>
+<text class="th" x="218" y="62">E</text><text class="th" x="434" y="332">F</text>
+<text class="th" x="252" y="112">G</text><text class="th" x="388" y="278">H</text></svg>

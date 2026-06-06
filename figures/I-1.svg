@@ -1,0 +1,12 @@
+<svg width="100%" viewBox="0 0 680 520" role="img"><title>I.1 equilateral triangle</title>
+<circle cx="240" cy="300" r="200" fill="none" stroke="#5f7d8a" stroke-width="1.2" stroke-dasharray="4 6"/>
+<circle cx="440" cy="300" r="200" fill="none" stroke="#5f7d8a" stroke-width="1.2" stroke-dasharray="4 6"/>
+<line x1="240" y1="300" x2="440" y2="300" stroke="var(--color-text-primary)" stroke-width="2"/>
+<line x1="240" y1="300" x2="340" y2="126.8" stroke="#22e0ff" stroke-width="2"/>
+<line x1="440" y1="300" x2="340" y2="126.8" stroke="#22e0ff" stroke-width="2"/>
+<circle cx="240" cy="300" r="3.5" fill="var(--color-text-primary)"/>
+<circle cx="440" cy="300" r="3.5" fill="var(--color-text-primary)"/>
+<circle cx="340" cy="126.8" r="3.5" fill="#22e0ff"/>
+<text class="th" x="218" y="324">A</text>
+<text class="th" x="452" y="324">B</text>
+<text class="th" x="332" y="112">C</text></svg>

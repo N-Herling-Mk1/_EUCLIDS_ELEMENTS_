@@ -1,0 +1,45 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELEMENTS · a working notebook</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&family=Exo+2:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.0/marked.min.js"></script>
+<link rel="stylesheet" href="css/theme.css">
+<header>
+  <div class="brand">ELEMENTS</div>
+  <div class="tag">Euclid · a working notebook</div>
+  <div class="spacer"></div>
+  <div class="toggle">
+    <button id="vProp" class="on" onclick="App.setView('prop')">Read</button>
+    <button id="vMap" onclick="App.setView('map')">Map</button>
+  </div>
+</header>
+<main>
+  <aside class="nav">
+    <select class="bookpick" id="bookpick" onchange="App.pickBook(this.value)"></select>
+    <div class="foundlink" id="foundlink" onclick="App.open('foundations')">▸ Foundations · defs · postulates</div>
+    <div class="navhead" id="navhead">Book I</div>
+    <ul class="plist" id="plist"></ul>
+  </aside>
+  <section class="content" id="content"></section>
+  <aside class="notes">
+    <div class="ntop"><div class="navhead">My notes</div>
+      <select class="status" id="statusSel" onchange="App.setStatus(this.value)">
+        <option value="todo">○ todo</option><option value="wip">◐ in progress</option>
+        <option value="review">◑ review</option><option value="done">● done</option>
+      </select></div>
+    <div class="ntabs"><button id="tEdit" class="on" onclick="App.noteTab('edit')">Edit</button>
+      <button id="tPrev" onclick="App.noteTab('prev')">Preview</button></div>
+    <textarea id="noteEdit" spellcheck="false" oninput="App.onNote()"></textarea>
+    <div id="notePrev" class="prose"></div>
+    <div class="pathhint" id="pathhint"></div>
+    <div class="nbtns"><button onclick="App.copyMd()">Copy .md</button>
+      <button onclick="App.copyFig()">Copy .svg</button></div>
+  </aside>
+</main>
+<div class="map" id="map"></div>
+<div class="toast" id="toast"></div>
+<script src="js/app.js"></script>

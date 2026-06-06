@@ -1,0 +1,588 @@
+{
+ "books": [
+  {
+   "n": 1,
+   "roman": "I",
+   "title": "Plane geometry · congruence · Pythagoras",
+   "count": 48
+  },
+  {
+   "n": 2,
+   "roman": "II",
+   "title": "Geometric algebra",
+   "count": 14
+  },
+  {
+   "n": 3,
+   "roman": "III",
+   "title": "Circles",
+   "count": 37
+  },
+  {
+   "n": 4,
+   "roman": "IV",
+   "title": "Inscribed & circumscribed figures",
+   "count": 16
+  },
+  {
+   "n": 5,
+   "roman": "V",
+   "title": "Theory of proportion (Eudoxus)",
+   "count": 25
+  },
+  {
+   "n": 6,
+   "roman": "VI",
+   "title": "Similar figures",
+   "count": 33
+  },
+  {
+   "n": 7,
+   "roman": "VII",
+   "title": "Number theory I",
+   "count": 39
+  },
+  {
+   "n": 8,
+   "roman": "VIII",
+   "title": "Continued proportions",
+   "count": 27
+  },
+  {
+   "n": 9,
+   "roman": "IX",
+   "title": "Number theory II",
+   "count": 36
+  },
+  {
+   "n": 10,
+   "roman": "X",
+   "title": "Incommensurables — the monster",
+   "count": 115
+  },
+  {
+   "n": 11,
+   "roman": "XI",
+   "title": "Solid geometry",
+   "count": 39
+  },
+  {
+   "n": 12,
+   "roman": "XII",
+   "title": "Method of exhaustion",
+   "count": 18
+  },
+  {
+   "n": 13,
+   "roman": "XIII",
+   "title": "The five Platonic solids",
+   "count": 18
+  }
+ ],
+ "order": {
+  "I": [
+   "I-1",
+   "I-2",
+   "I-3",
+   "I-4",
+   "I-5",
+   "I-6",
+   "I-7",
+   "I-8",
+   "I-9",
+   "I-10",
+   "I-11",
+   "I-12",
+   "I-13",
+   "I-14",
+   "I-15",
+   "I-16",
+   "I-17",
+   "I-18",
+   "I-19",
+   "I-20",
+   "I-21",
+   "I-22",
+   "I-23",
+   "I-24",
+   "I-25",
+   "I-26",
+   "I-27",
+   "I-28",
+   "I-29",
+   "I-30",
+   "I-31",
+   "I-32",
+   "I-33",
+   "I-34",
+   "I-35",
+   "I-36",
+   "I-37",
+   "I-38",
+   "I-39",
+   "I-40",
+   "I-41",
+   "I-42",
+   "I-43",
+   "I-44",
+   "I-45",
+   "I-46",
+   "I-47",
+   "I-48"
+  ]
+ },
+ "props": {
+  "I-1": {
+   "title": "Construct an equilateral triangle",
+   "type": "problem",
+   "status": "done",
+   "deps": [],
+   "figure": "I-1.svg",
+   "figcap": "two circles of radius AB meet at C — triangle ABC is equilateral"
+  },
+  "I-10": {
+   "title": "Bisect a segment",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-1",
+    "I-4",
+    "I-9"
+   ]
+  },
+  "I-11": {
+   "title": "Erect a perpendicular",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-1",
+    "I-3",
+    "I-8"
+   ]
+  },
+  "I-12": {
+   "title": "Drop a perpendicular",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-8",
+    "I-10"
+   ]
+  },
+  "I-13": {
+   "title": "Angles on a straight line",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-11"
+   ]
+  },
+  "I-14": {
+   "title": "Converse: lines in a straight line",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-13"
+   ]
+  },
+  "I-15": {
+   "title": "Vertical angles are equal",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-13"
+   ]
+  },
+  "I-16": {
+   "title": "Exterior angle inequality",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-3",
+    "I-4",
+    "I-10",
+    "I-15"
+   ]
+  },
+  "I-17": {
+   "title": "Two angles less than two right angles",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-13",
+    "I-16"
+   ]
+  },
+  "I-18": {
+   "title": "Greater side, greater angle",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-5",
+    "I-16"
+   ]
+  },
+  "I-19": {
+   "title": "Greater angle, greater side",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-5",
+    "I-18"
+   ]
+  },
+  "I-2": {
+   "title": "Copy a segment to a point",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-1"
+   ]
+  },
+  "I-20": {
+   "title": "Triangle inequality",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-5",
+    "I-19"
+   ]
+  },
+  "I-21": {
+   "title": "Interior point: shorter but wider",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-16",
+    "I-20"
+   ]
+  },
+  "I-22": {
+   "title": "Triangle from three segments",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-3",
+    "I-20"
+   ]
+  },
+  "I-23": {
+   "title": "Copy an angle",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-8",
+    "I-22"
+   ]
+  },
+  "I-24": {
+   "title": "Greater included angle, greater base",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-4",
+    "I-5",
+    "I-19",
+    "I-23"
+   ]
+  },
+  "I-25": {
+   "title": "Greater base, greater angle",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-4",
+    "I-24"
+   ]
+  },
+  "I-26": {
+   "title": "ASA and AAS congruence",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-4",
+    "I-16"
+   ]
+  },
+  "I-27": {
+   "title": "Alternate angles ⇒ parallel",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-16"
+   ]
+  },
+  "I-28": {
+   "title": "Corresponding angles ⇒ parallel",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-13",
+    "I-15",
+    "I-27"
+   ]
+  },
+  "I-29": {
+   "title": "Alternate angles & the parallel postulate",
+   "type": "theorem",
+   "status": "done",
+   "deps": [
+    "I-13",
+    "I-15"
+   ],
+   "figure": "I-29.svg",
+   "figcap": "transversal EF on parallels AB, CD — alternate interior angles α"
+  },
+  "I-3": {
+   "title": "Cut off a lesser from a greater",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-2"
+   ]
+  },
+  "I-30": {
+   "title": "Transitivity of parallels",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-29"
+   ]
+  },
+  "I-31": {
+   "title": "Parallel through a point",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-23",
+    "I-27"
+   ]
+  },
+  "I-32": {
+   "title": "Angle sum of a triangle",
+   "type": "theorem",
+   "status": "done",
+   "deps": [
+    "I-13",
+    "I-29",
+    "I-31"
+   ],
+   "figure": "I-32.svg",
+   "figcap": "BC produced to D; CE ∥ BA — exterior angle ACD = 1 + 2"
+  },
+  "I-33": {
+   "title": "Equal & parallel joins",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-4",
+    "I-27",
+    "I-29"
+   ]
+  },
+  "I-34": {
+   "title": "Parallelogram properties",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-4",
+    "I-26",
+    "I-29"
+   ]
+  },
+  "I-35": {
+   "title": "Parallelograms, same base",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-4",
+    "I-34"
+   ]
+  },
+  "I-36": {
+   "title": "Parallelograms, equal bases",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-33",
+    "I-34",
+    "I-35"
+   ]
+  },
+  "I-37": {
+   "title": "Triangles, same base",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-31",
+    "I-34",
+    "I-35"
+   ]
+  },
+  "I-38": {
+   "title": "Triangles, equal bases",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-31",
+    "I-34",
+    "I-36"
+   ]
+  },
+  "I-39": {
+   "title": "Equal triangles ⇒ same parallels",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-31",
+    "I-37"
+   ]
+  },
+  "I-4": {
+   "title": "SAS congruence",
+   "type": "theorem",
+   "status": "todo",
+   "deps": []
+  },
+  "I-40": {
+   "title": "Equal triangles, equal bases ⇒ same parallels",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-31",
+    "I-38"
+   ]
+  },
+  "I-41": {
+   "title": "Parallelogram double triangle",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-34",
+    "I-37"
+   ]
+  },
+  "I-42": {
+   "title": "Parallelogram equal to a triangle",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-10",
+    "I-23",
+    "I-31",
+    "I-38",
+    "I-41"
+   ]
+  },
+  "I-43": {
+   "title": "Complements are equal",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-34"
+   ]
+  },
+  "I-44": {
+   "title": "Apply a parallelogram to a line",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-15",
+    "I-29",
+    "I-31",
+    "I-42",
+    "I-43"
+   ]
+  },
+  "I-45": {
+   "title": "Parallelogram equal to a figure",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-14",
+    "I-29",
+    "I-30",
+    "I-42",
+    "I-44"
+   ]
+  },
+  "I-46": {
+   "title": "Construct a square",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-3",
+    "I-11",
+    "I-29",
+    "I-31",
+    "I-34"
+   ]
+  },
+  "I-47": {
+   "title": "Pythagoras",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-4",
+    "I-14",
+    "I-41",
+    "I-46"
+   ]
+  },
+  "I-48": {
+   "title": "Converse of Pythagoras",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-3",
+    "I-8",
+    "I-11",
+    "I-47"
+   ]
+  },
+  "I-5": {
+   "title": "Pons asinorum (base angles)",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-3",
+    "I-4"
+   ]
+  },
+  "I-6": {
+   "title": "Converse of the base-angles theorem",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-4"
+   ]
+  },
+  "I-7": {
+   "title": "Uniqueness of triangle on a base",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-5"
+   ]
+  },
+  "I-8": {
+   "title": "SSS congruence",
+   "type": "theorem",
+   "status": "todo",
+   "deps": [
+    "I-7"
+   ]
+  },
+  "I-9": {
+   "title": "Bisect an angle",
+   "type": "problem",
+   "status": "todo",
+   "deps": [
+    "I-1",
+    "I-3",
+    "I-8"
+   ]
+  }
+ },
+ "foundations": true
+}
